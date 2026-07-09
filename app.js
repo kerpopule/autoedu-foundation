@@ -143,7 +143,7 @@
       } catch (_) { /* storage may be blocked */ }
 
       formMsg.style.color = '';
-      formMsg.textContent = '🎉 Thanks! Check your inbox to confirm.';
+      formMsg.textContent = 'Thanks — this demo form saved your email on this device. For now, please email hello@autoedu.org to start a conversation.';
       input.value = '';
       setTimeout(() => { formMsg.textContent = ''; }, 6000);
     });
